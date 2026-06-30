@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dragón y Cóndor — Inteligencia China-América Latina</title>
+<meta name="description" content="Brief de inteligencia geopolítica y económica sobre la relación China-América Latina, para inversores y analistas de riesgo-país.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0f1410;
+    --bg-card: #161d18;
+    --border: #2a342c;
+    --text-primary: #f2f0e8;
+    --text-secondary: #a8b0a3;
+    --text-muted: #6f786c;
+    --accent: #c2542f;
+    --accent-light: #e8a87c;
+    --jade: #3a7d5c;
+    --font-sans: 'Inter', -apple-system, sans-serif;
+    --font-serif: 'Source Serif 4', Georgia, serif;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  header.hero {
+    padding: 96px 0 72px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+  }
+  .eyebrow {
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent-light);
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+  h1 {
+    font-family: var(--font-serif);
+    font-size: 52px;
+    font-weight: 600;
+    line-height: 1.1;
+    margin-bottom: 24px;
+    letter-spacing: -0.01em;
+  }
+  .tagline {
+    font-size: 19px;
+    color: var(--text-secondary);
+    max-width: 540px;
+    margin: 0 auto 40px;
+  }
+  .cta-row {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    transition: opacity 0.15s ease;
+  }
+  .btn:hover { opacity: 0.88; }
+  .btn-primary {
+    background: var(--accent);
+    color: #fff;
+  }
+  .btn-secondary {
+    background: transparent;
+    color: var(--text-primary);
+    border: 1px solid var(--border);
+  }
+  .free-note {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 16px;
+  }
+  section {
+    padding: 64px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  section:last-of-type { border-bottom: none; }
+  h2 {
+    font-family: var(--font-serif);
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 32px;
+  }
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+  .feature h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--accent-light);
+  }
+  .feature p {
+    font-size: 14.5px;
+    color: var(--text-secondary);
+  }
+  .sample-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 32px;
+  }
+  .sample-card .label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+  }
+  .sample-card h3 {
+    font-family: var(--font-serif);
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 14px;
+    line-height: 1.3;
+  }
+  .sample-card p {
+    font-size: 15px;
+    color: var(--text-secondary);
+  }
+  .audience-list {
+    list-style: none;
+    display: grid;
+    gap: 14px;
+  }
+  .audience-list li {
+    font-size: 15.5px;
+    color: var(--text-secondary);
+    padding-left: 22px;
+    position: relative;
+  }
+  .audience-list li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: var(--accent-light);
+  }
+  .pricing-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 36px;
+    text-align: center;
+    max-width: 360px;
+    margin: 0 auto;
+  }
+  .price {
+    font-family: var(--font-serif);
+    font-size: 44px;
+    font-weight: 600;
+    margin: 16px 0 4px;
+  }
+  .price span {
+    font-size: 16px;
+    color: var(--text-muted);
+    font-family: var(--font-sans);
+    font-weight: 400;
+  }
+  .pricing-note {
+    font-size: 13.5px;
+    color: var(--text-muted);
+    margin-top: 18px;
+  }
+  footer {
+    padding: 48px 0;
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  footer a { color: var(--text-secondary); }
+  @media (max-width: 640px) {
+    h1 { font-size: 36px; }
+    .grid-3 { grid-template-columns: 1fr; }
+    header.hero { padding: 64px 0 48px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Dragón y Cóndor</p>
+    <h1>China y América Latina, antes de que lo lea la competencia</h1>
+    <p class="tagline">Brief de inteligencia geopolítica y económica sobre la relación China-América Latina: inversión, comercio y movimientos estratégicos, resumidos y con contexto, directo a tu casilla.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://dragonycondor.substack.com" target="_blank" rel="noopener">Suscribirme gratis</a>
+      <a class="btn btn-secondary" href="https://mpago.la/25F89UV" target="_blank" rel="noopener">Apoyar el proyecto</a>
+    </div>
+    <p class="free-note">Gratis por ahora. Sin spam, cancelás cuando quieras.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Por qué existe esto</h2>
+    <div class="grid-3">
+      <div class="feature">
+        <h3>Un solo punto ciego</h3>
+        <p>China es el segundo socio comercial de América Latina y casi nadie cubre esa relación con foco diario. Acá sí.</p>
+      </div>
+      <div class="feature">
+        <h3>Curado, no genérico</h3>
+        <p>Fuentes chinas y latinoamericanas, filtradas por relevancia real — no un agregador automático de titulares.</p>
+      </div>
+      <div class="feature">
+        <h3>Con contexto, no solo noticia</h3>
+        <p>Cada nota explica por qué importa para quien invierte o analiza riesgo-país, no solo qué pasó.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Así se ve un brief</h2>
+    <div class="sample-card">
+      <p class="label">Ejemplo real</p>
+      <h3>China pledges extra US$14.7 million in earthquake relief to Venezuela</h3>
+      <p>China anunció una asistencia adicional de 100 millones de yuanes (US$14,7 millones) en materiales de socorro para Venezuela tras dos terremotos que dejaron al menos 1.450 muertos. El episodio es relevante para la relación bilateral porque ilustra la disposición de Beijing a activar mecanismos de asistencia de emergencia con rapidez ante crisis en la región, reforzando su presencia en un país estratégico.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Para quién es</h2>
+    <ul class="audience-list">
+      <li>Inversores con exposición o interés en mercados latinoamericanos</li>
+      <li>Analistas de riesgo-país y consultoras chicas</li>
+      <li>Periodistas y medios que cubren la región</li>
+      <li>Cualquiera que necesite entender, no solo enterarse</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Precio</h2>
+    <div class="pricing-card">
+      <p style="font-size: 14px; color: var(--text-secondary);">Suscripción gratuita disponible ahora</p>
+      <p class="price">USD 7<span> /mes</span></p>
+      <p style="font-size: 14px; color: var(--text-secondary);">tier de apoyo, opcional</p>
+      <a class="btn btn-primary" style="margin-top: 20px; width: 100%;" href="https://mpago.la/25F89UV" target="_blank" rel="noopener">Aportar vía Mercado Pago</a>
+      <p class="pricing-note">El cobro nativo en Substack todavía no está disponible para Argentina — mientras tanto, los aportes van directo por Mercado Pago.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><a href="https://dragonycondor.substack.com" target="_blank" rel="noopener">dragonycondor.substack.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
